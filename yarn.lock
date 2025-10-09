@@ -143,7 +143,7 @@ __metadata:
     istanbul-combine: "npm:^0.3.0"
     keccak256: "npm:^1.0.6"
     merkletreejs: "npm:^0.4.1"
-    prettier: "npm:^3.3.2"
+    prettier: "npm:^3.6.2"
     prettier-plugin-solidity: "npm:^1.3.1"
     prompt: "npm:^1.3.0"
     prompt-sync: "npm:^4.2.0"
@@ -181,7 +181,7 @@ __metadata:
     lint-staged: "npm:^15.2.10"
     lodash: "npm:^4.17.21"
     merkletreejs: "npm:^0.4.1"
-    prettier: "npm:^3.3.2"
+    prettier: "npm:^3.6.2"
     tsconfig: "npm:*"
     tsup: "npm:^8.1.0"
     typescript: "npm:^5.4.5"
@@ -9497,7 +9497,7 @@ __metadata:
     "@graphql-codegen/typescript-urql": "npm:^4.0.0"
     dotenv: "npm:^16.4.5"
     husky: "npm:^9.0.11"
-    prettier: "npm:^3.3.2"
+    prettier: "npm:^3.6.2"
   languageName: unknown
   linkType: soft
 
@@ -19920,12 +19920,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:^3.3.2":
-  version: 3.3.2
-  resolution: "prettier@npm:3.3.2"
+"prettier@npm:^3.6.2":
+  version: 3.6.2
+  resolution: "prettier@npm:3.6.2"
   bin:
     prettier: bin/prettier.cjs
-  checksum: 10c0/39ed27d17f0238da6dd6571d63026566bd790d3d0edac57c285fbab525982060c8f1e01955fe38134ab10f0951a6076da37f015db8173c02f14bc7f0803a384c
+  checksum: 10c0/488cb2f2b99ec13da1e50074912870217c11edaddedeadc649b1244c749d15ba94e846423d062e2c4c9ae683e2d65f754de28889ba06e697ac4f988d44f45812
   languageName: node
   linkType: hard
 
