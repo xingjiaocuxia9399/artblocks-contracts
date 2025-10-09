@@ -104,7 +104,7 @@ __metadata:
     "@nomicfoundation/hardhat-verify": "npm:^2.0.5"
     "@nomiclabs/hardhat-ethers": "npm:^2.2.1"
     "@nomiclabs/hardhat-solhint": "npm:^3.1.0"
-    "@nomiclabs/hardhat-truffle5": "npm:^2.0.7"
+    "@nomiclabs/hardhat-truffle5": "npm:^2.1.0"
     "@nomiclabs/hardhat-waffle": "npm:^2.0.3"
     "@nomiclabs/hardhat-web3": "npm:^2.0.0"
     "@openzeppelin-0.5/contracts": "npm:@openzeppelin/contracts@2.5.1"
@@ -6007,9 +6007,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nomiclabs/hardhat-truffle5@npm:^2.0.7":
-  version: 2.0.7
-  resolution: "@nomiclabs/hardhat-truffle5@npm:2.0.7"
+"@nomiclabs/hardhat-truffle5@npm:^2.1.0":
+  version: 2.1.0
+  resolution: "@nomiclabs/hardhat-truffle5@npm:2.1.0"
   dependencies:
     "@nomiclabs/truffle-contract": "npm:^4.2.23"
     "@types/chai": "npm:^4.2.0"
@@ -6017,10 +6017,10 @@ __metadata:
     ethereumjs-util: "npm:^7.1.4"
     fs-extra: "npm:^7.0.1"
   peerDependencies:
-    "@nomiclabs/hardhat-web3": ^2.0.0
-    hardhat: ^2.6.4
+    "@nomiclabs/hardhat-web3": ^2.1.0
+    hardhat: ^2.26.0
     web3: ^1.0.0-beta.36
-  checksum: 10c0/0ebb298314496b2f64fd117d14b01241db62be2269520b4a28eeb17958e9c1e25fb9921c0fa5db367d47526078fb45ff398f6b5349bf7e5d636853d8a1b210ae
+  checksum: 10c0/385ae2b5a339aec089e44c4e9af10f9d2a277dc3ec2947139f9148319b7fdbd351707b9088a7871abbe8c48cdac0dc6def96023b3d8d93b91cf76efcd0622e2e
   languageName: node
   linkType: hard
 
